@@ -1838,8 +1838,8 @@ function Footer() {
         </FadeInUp>
       </div>
 
-      <div className="mx-auto mb-14 grid max-w-7xl grid-cols-1 gap-10 md:mb-24 md:grid-cols-3 md:gap-12">
-        <div className="flex flex-col items-center md:items-start">
+      <div className="mx-auto mb-14 grid max-w-7xl grid-cols-2 gap-x-4 gap-y-10 md:mb-24 md:grid-cols-3 md:gap-12">
+        <div className="col-span-2 flex flex-col items-center md:col-span-1 md:items-start">
           <LogoStacked />
           <p className="mt-6 text-sm leading-relaxed text-muted md:text-left">Professional car care, restoration and detailing. Quality work, honest advice — every vehicle, every time.</p>
           <div className="mt-6 flex gap-3">
@@ -1848,15 +1848,15 @@ function Footer() {
             <a href={WA_DEFAULT} target="_blank" rel="noopener" aria-label="WhatsApp" className="social-icon flex h-14 w-14 items-center justify-center rounded-full border border-white/10 text-[#25D366] transition-all duration-300 hover:border-[#25D366] hover:bg-[#25D366] hover:text-white md:h-11 md:w-11"><Icon name="wa" size={20} className="md:hidden" /><Icon name="wa" size={16} className="hidden md:block" /></a>
           </div>
         </div>
-        <nav aria-label="Quick links" className="flex flex-col items-center md:items-start">
+        <nav aria-label="Quick links" className="flex flex-col items-start text-left">
           <h3 className="mb-5 text-sm font-bold uppercase tracking-[0.2em] text-white">Quick Links</h3>
-          <ul className="space-y-3 text-center md:text-left">
+          <ul className="space-y-3">
             {NAV_LINKS.map(l => <li key={l.id}><a href={'#' + l.id} className="text-sm text-white transition-colors hover:text-accent">{l.label}</a></li>)}
           </ul>
         </nav>
-        <nav aria-label="Services" className="flex flex-col items-center md:items-start">
+        <nav aria-label="Services" className="flex flex-col items-start text-left">
           <h3 className="mb-5 text-sm font-bold uppercase tracking-[0.2em] text-white">Services</h3>
-          <ul className="space-y-3 text-center md:text-left">
+          <ul className="space-y-3">
             {SERVICES.map(s => <li key={s.num}><a href="#services" className="text-sm text-white transition-colors hover:text-accent">{s.name}</a></li>)}
           </ul>
         </nav>
