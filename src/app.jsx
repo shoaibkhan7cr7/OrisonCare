@@ -377,7 +377,7 @@ function Navbar() {
     <header ref={headerRef} className={'fixed inset-x-0 top-0 z-50 transition-all duration-500 ' + (scrolled || open ? 'border-b border-white/5 bg-black/80 backdrop-blur-md' : 'bg-transparent')}>
       <div className={'mx-auto flex max-w-7xl items-center justify-between px-4 md:px-6 transition-all duration-500 ' + (scrolled ? 'py-3 md:py-2.5' : 'py-3 md:py-4')}>
         <Logo />
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-6 whitespace-nowrap xl:flex" aria-label="Primary">
           {NAV_LINKS.map(l => (
             <a key={l.id} href={'#' + l.id} aria-current={active === l.id ? 'page' : undefined}
               className={'relative text-sm font-semibold transition-colors duration-300 ' + (active === l.id ? 'text-accent' : 'text-white hover:text-accent')}>
@@ -387,16 +387,16 @@ function Navbar() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <a href="#contact" className="hidden min-h-[44px] items-center rounded-full bg-accent px-5 py-2.5 text-[15px] font-bold text-[#050505] transition-all duration-300 hover:bg-[#00BFEB] hover:shadow-[0_10px_36px_rgba(0,214,255,0.35)] active:scale-95 md:inline-flex">Book a Service</a>
+          <a href="#contact" className="hidden min-h-[44px] items-center rounded-full bg-accent px-5 py-2.5 text-[15px] font-bold text-[#050505] transition-all duration-300 hover:bg-[#00BFEB] hover:shadow-[0_10px_36px_rgba(0,214,255,0.35)] active:scale-95 whitespace-nowrap md:inline-flex">Book a Service</a>
           <button onClick={() => setOpen(o => !o)} aria-label={open ? 'Close navigation' : 'Open navigation'}
             aria-expanded={open} aria-controls="mobile-menu"
-            className="relative flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-[#00D6FF]/10 text-[#00D6FF] transition-colors hover:bg-[#00D6FF]/20 hover:text-[#00D6FF] md:hidden">
+            className="relative flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-[#00D6FF]/10 text-[#00D6FF] transition-colors hover:bg-[#00D6FF]/20 hover:text-[#00D6FF] xl:hidden">
             <span aria-hidden="true" className={'absolute inset-0 flex items-center justify-center transition-all duration-300 ' + (open ? 'rotate-90 opacity-0' : 'rotate-0 opacity-100')}><Icon name="menu" size={20} /></span>
             <span aria-hidden="true" className={'absolute inset-0 flex items-center justify-center transition-all duration-300 ' + (open ? 'rotate-0 opacity-100' : 'rotate-90 opacity-0')}><Icon name="x" size={20} /></span>
           </button>
         </div>
       </div>
-      <div id="mobile-menu" className={'overflow-hidden transition-all duration-500 ease-out md:hidden ' + (open ? 'max-h-[480px] opacity-100' : 'max-h-0 invisible opacity-0')}>
+      <div id="mobile-menu" className={'overflow-hidden transition-all duration-500 ease-out xl:hidden ' + (open ? 'max-h-[480px] opacity-100' : 'max-h-0 invisible opacity-0')}>
         <nav className="flex flex-col gap-1 border-t border-white/5 bg-black/90 px-4 py-5 backdrop-blur-md" aria-label="Mobile">
           {NAV_LINKS.map((l, i) => (
             <a key={l.id} href={'#' + l.id} onClick={() => setOpen(false)}
