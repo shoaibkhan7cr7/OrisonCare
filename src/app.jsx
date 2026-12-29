@@ -387,7 +387,7 @@ function Navbar() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <a href="#contact" className="hidden min-h-[44px] items-center rounded-full bg-accent px-5 py-2.5 text-[15px] font-bold text-[#050505] transition-all duration-300 hover:bg-[#00BFEB] hover:shadow-[0_10px_36px_rgba(0,214,255,0.35)] active:scale-95 whitespace-nowrap md:inline-flex">Book a Service</a>
+          <a href="#contact" className="hidden min-h-[44px] items-center rounded-full bg-accent px-5 py-2.5 text-[15px] font-bold text-[#050505] transition-all duration-300 hover:bg-[#00BFEB] hover:shadow-[0_10px_36px_rgba(0,214,255,0.35)] active:scale-95 whitespace-nowrap xl:inline-flex">Book a Service</a>
           <button onClick={() => setOpen(o => !o)} aria-label={open ? 'Close navigation' : 'Open navigation'}
             aria-expanded={open} aria-controls="mobile-menu"
             className="relative flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-[#00D6FF]/10 text-[#00D6FF] transition-colors hover:bg-[#00D6FF]/20 hover:text-[#00D6FF] xl:hidden">
@@ -1394,13 +1394,13 @@ function Why() {
         <SectionHead kicker="The ORISON Standard" title={<>Why choose ORISON CAR CARE<span className="text-accent">?</span></>} />
         <div className="mt-10 md:mt-14">
           <div className="relative">
-            <div className="scrollbar-hide -mx-4 sm:-mx-6 flex snap-x snap-mandatory gap-6 overflow-x-auto px-4 sm:px-6 pb-4 md:grid md:grid-cols-2 lg:grid-cols-3 md:overflow-visible md:gap-6 md:p-0 md:pb-0">
+            <div className="scrollbar-hide -mx-4 sm:-mx-6 flex snap-x snap-mandatory gap-6 overflow-x-auto px-[7.5%] pb-4 md:mx-0 md:grid md:grid-cols-2 lg:grid-cols-3 md:overflow-visible md:gap-6 md:p-0 md:pb-0">
               {WHY.map((w, i) => (
-                <FadeInUp key={w.title} delay={i * 100} className="flex-none w-[85%] snap-start md:w-auto md:flex-none">
+                <FadeInUp key={w.title} delay={i * 100} className="flex-none w-full snap-center md:w-auto md:flex-none">
                   <div className="neon h-full md:sticky md:top-32" style={{'--beamDelay': (i * -1.4) + 's'}}>
                     <div className="neon-clip">
-                      <div className="neon-inner group bg-panel p-7">
-                        <span className="flex h-12 w-12 items-center justify-center rounded-2xl border border-accent/25 bg-accent/10 text-accent transition-transform duration-500 group-hover:-translate-y-1">
+                      <div className="neon-inner group bg-panel p-7 text-center">
+                        <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl border border-accent/25 bg-accent/10 text-accent transition-transform duration-500 group-hover:-translate-y-1">
                           <Icon name={w.icon} size={22} />
                         </span>
                         <h3 className="mt-6 text-[18px] font-bold text-white md:text-xl">{w.title}</h3>
