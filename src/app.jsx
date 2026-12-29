@@ -474,7 +474,7 @@ function Hero() {
 function Marquee() {
   const track = [...SERVICES, ...SERVICES, ...SERVICES];
   return (
-    <section aria-label="Our services ticker" className="py-16 md:py-16">
+    <section aria-label="Our services ticker" className="py-8 md:py-10">
       <p className="mb-8 text-center text-sm font-medium text-faint">Everything your car needs — under one roof</p>
       <div className="marquee mask-fade-x w-full overflow-hidden">
         <div className="marquee-track flex w-max items-center">
@@ -495,7 +495,7 @@ function Marquee() {
 function CarBrandsMarquee() {
   const track = [...CAR_BRANDS, ...CAR_BRANDS];
   return (
-    <section aria-label="Car brands we service" className="border-y border-white/5 bg-black/80 py-12 md:py-16 backdrop-blur-sm">
+    <section aria-label="Car brands we service" className="border-y border-white/5 bg-black/80 py-8 md:py-10 backdrop-blur-sm">
       <p className="mb-6 text-center text-sm font-medium text-faint">We service all major car brands</p>
       <div className="car-marquee mask-fade-x w-full overflow-hidden">
         <div className="car-marquee-track flex w-max items-center">
@@ -540,7 +540,7 @@ function Counter({to, duration=1800}) {
 }
 function Stats() {
   return (
-    <section aria-label="Our track record" className="border-y border-white/5 bg-panel py-20 md:py-32">
+    <section aria-label="Our track record" className="border-y border-white/5 bg-panel py-10 md:py-12 lg:py-16">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 text-center sm:grid-cols-3">
         {STATS.map((s, i) => (
           <FadeInUp key={s.label} delay={i * 120}>
@@ -557,7 +557,7 @@ function Stats() {
 /* ---------------- About ---------------- */
 function About() {
   return (
-    <section id="about" className="overflow-x-clip py-20 scroll-mt-24 md:py-40">
+    <section id="about" className="overflow-x-clip py-10 scroll-mt-24 md:py-12 lg:py-16">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20">
         <FadeInUp>
           <div className="relative overflow-hidden rounded-3xl border border-white/10">
@@ -886,7 +886,7 @@ function Services({onLearn}) {
   const [viewMode, setViewMode] = useState('stack'); // 'stack' | 'grid'
 
   return (
-    <section id="services" className="overflow-x-clip py-20 scroll-mt-24 md:py-36">
+    <section id="services" className="overflow-x-clip py-10 scroll-mt-24 md:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHead
           kicker="Our Services"
@@ -1011,7 +1011,7 @@ function ServiceModal({svc, onClose, onBook}) {
 /* ---------------- Featured showcase ---------------- */
 function Featured() {
   return (
-    <section aria-label="Featured transformation showcase" className="overflow-x-clip border-y border-white/5 bg-panel py-20 md:py-32">
+    <section aria-label="Featured transformation showcase" className="overflow-x-clip border-y border-white/5 bg-panel py-10 md:py-12 lg:py-16">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16">
         <FadeInUp className="lg:col-span-7">
           <div className="relative overflow-hidden rounded-3xl border border-white/10">
@@ -1115,7 +1115,7 @@ function PaintStudio() {
   };
 
   return (
-    <section id="paint-studio" aria-label="Interactive Paint Studio" className="relative overflow-hidden border-y border-white/5 bg-[#080B0E] py-20 md:py-32 scroll-mt-24">
+    <section id="paint-studio" aria-label="Interactive Paint Studio" className="relative overflow-hidden border-y border-white/5 bg-[#080B0E] py-10 md:py-12 lg:py-16 scroll-mt-24">
       {/* Background ambient lighting */}
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
         <div
@@ -1332,7 +1332,7 @@ function BeforeAfterSection() {
   const current = TRANSFORMS.find(t => t.id === activeTab) || TRANSFORMS[0];
 
   return (
-    <section id="transformations" aria-label="Real Transformations" className="py-20 md:py-32 scroll-mt-24">
+    <section id="transformations" aria-label="Real Transformations" className="py-10 md:py-12 lg:py-16 scroll-mt-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <FadeInUp className="text-center">
           <p className="mb-3 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-[#FF4655]">
@@ -1389,7 +1389,7 @@ function BeforeAfterSection() {
 /* ---------------- The ORISON Standard (Neon Border cards) ---------------- */
 function Why() {
   return (
-    <section aria-label="Why choose ORISON CAR CARE" className="overflow-x-clip py-20 md:py-32">
+    <section aria-label="Why choose ORISON CAR CARE" className="overflow-x-clip py-10 md:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHead kicker="The ORISON Standard" title={<>Why choose ORISON CAR CARE<span className="text-accent">?</span></>} />
         <div className="mt-10 md:mt-14">
@@ -1421,7 +1421,7 @@ function Why() {
 /* ---------------- Process ---------------- */
 function Process() {
   return (
-    <section aria-label="How it works" className="border-y border-white/5 bg-panel py-20 md:py-32">
+    <section aria-label="How it works" className="border-y border-white/5 bg-panel py-10 md:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHead kicker="Process" title={<>How it <EM>works.</EM></>} sub="Four simple steps — from booking to delivery." />
         <div className="relative mt-12 md:mt-16">
@@ -1645,7 +1645,7 @@ function Gallery() {
     return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = ''; };
   }, [lb, filtered.length]);
   return (
-    <section id="gallery" className="py-20 scroll-mt-24 md:py-40">
+    <section id="gallery" className="py-10 scroll-mt-24 md:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <FadeInUp className="text-center">
           <p className="mb-4 flex items-center justify-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-accent">
@@ -1720,7 +1720,7 @@ function Testimonials() {
     el.scrollBy({left: dir * w, behavior: 'smooth'});
   };
   return (
-    <section aria-label="Customer testimonials" className="border-y border-white/5 bg-panel py-20 md:py-32">
+    <section aria-label="Customer testimonials" className="border-y border-white/5 bg-panel py-10 md:py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHead kicker="Testimonials" title={<>What our customers <EM>say.</EM></>} />
         <div ref={trackRef} className="scrollbar-hide -mx-4 sm:-mx-6 mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 sm:px-6 pb-2">
@@ -1754,7 +1754,7 @@ function Testimonials() {
 function FAQ() {
   const [open, setOpen] = useState(0);
   return (
-    <section id="faq" aria-label="Frequently asked questions" className="py-20 scroll-mt-24 md:py-32">
+    <section id="faq" aria-label="Frequently asked questions" className="py-10 scroll-mt-24 md:py-12 lg:py-16">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
         <SectionHead kicker="FAQ" title={<>We've got <EM>answers.</EM></>} />
         <FadeInUp delay={120}>
@@ -1808,7 +1808,7 @@ function ContactMap() {
 /* ---------------- Contact ---------------- */
 function Contact() {
   return (
-    <section id="contact" className="py-20 scroll-mt-24 md:py-32">
+    <section id="contact" className="py-10 scroll-mt-24 md:py-12 lg:py-16">
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <FadeInUp className="text-center">
           <p className={KICK + ' justify-center'}><span className="h-px w-8 bg-accent/60"></span>Contact<span className="h-px w-8 bg-accent/60"></span></p>
@@ -1824,11 +1824,11 @@ function Contact() {
 /* ---------------- Footer ---------------- */
 function Footer() {
   return (
-    <footer aria-label="Footer" className="relative z-0 overflow-hidden border-t border-white/5 px-4 sm:px-6 pb-10 pt-20 md:pt-32">
+    <footer aria-label="Footer" className="relative z-0 overflow-hidden border-t border-white/5 px-4 sm:px-6 pb-10 pt-10 md:pt-16">
       <video aria-hidden="true" src={VIDEO} autoPlay muted loop playsInline preload="metadata" className="absolute inset-0 -z-10 h-full w-full object-cover opacity-40"></video>
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black via-black/60 to-black"></div>
 
-      <div className="mx-auto mb-16 max-w-3xl text-center md:mb-32">
+      <div className="mx-auto mb-10 max-w-3xl text-center md:mb-16">
         <FadeInUp>
           <h2 className="text-[clamp(26px,6vw,29px)] font-bold tracking-tight text-white md:text-[clamp(40px,5vw,56px)]">Give your car the care it <EM>deserves.</EM></h2>
           <p className="mx-auto mt-5 max-w-xl text-muted">Book your next service with ORISON CAR CARE and experience professional automotive care.</p>
@@ -1838,7 +1838,7 @@ function Footer() {
         </FadeInUp>
       </div>
 
-      <div className="mx-auto mb-14 grid max-w-7xl grid-cols-2 gap-x-4 gap-y-10 md:mb-24 md:grid-cols-3 md:gap-12">
+      <div className="mx-auto mb-10 grid max-w-7xl grid-cols-2 gap-x-4 gap-y-10 md:mb-14 md:grid-cols-3 md:gap-12">
         <div className="col-span-2 flex flex-col items-center md:col-span-1 md:items-start">
           <LogoStacked />
           <p className="mt-6 text-sm leading-relaxed text-muted md:text-left">Professional car care, restoration and detailing. Quality work, honest advice — every vehicle, every time.</p>
